@@ -1,6 +1,6 @@
 # 🧵 Threads — Full-Stack Social Media App
 
-A feature-rich, full-stack social media application inspired by **Meta's Threads**, built with **Next.js 15**, **MongoDB**, **Clerk Authentication**, and **UploadThing**. Users can create threads, reply, like, repost, search for other users, join communities, and more — all wrapped in a sleek dark-themed UI.
+A social app inspired by Meta's Threads, built with Next.js 15, MongoDB, Clerk and UploadThing. It started from a public tutorial, and I added likes, reposts and sharing.
 
 ![Next.js](https://img.shields.io/badge/Next.js-15.3-black?logo=next.js)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
